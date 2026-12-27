@@ -14,6 +14,7 @@ My portfolio focuses on Java/Spring, TypeScript and Python, with testable exampl
 
 | Project | What to examine | Access and status |
 | --- | --- | --- |
+| [DevOps Platform Lab](https://github.com/CorporateGuuu/devops-platform-lab) | Java microservices, GitOps, recovery, SRE, progressive delivery and real Kubernetes autoscaling | Public practice lab; [CI evidence](https://github.com/CorporateGuuu/devops-platform-lab/actions/workflows/ci.yml) | 
 | [Ops Intelligence](https://github.com/CorporateGuuu/n8n-wf-transfer) | FastAPI/Next.js tenant/auth/audit platform and Terraform cloud reference | Public source under a legacy repository name; tested reference, no cloud deployment claim |
 | Java Enterprise Workflow | Spring backend, durable workflow/outbox, HTTP contracts and PostgreSQL recovery | Private review source; tested draft changes, not a production deployment |
 | Nexus Tech Hub | TypeScript workflow governance, tenant-aware APIs and evidence-based founder planning | Private review source; integrations and rollout remain in progress |
@@ -22,6 +23,12 @@ My portfolio focuses on Java/Spring, TypeScript and Python, with testable exampl
 | [MDTS WhatsApp Bot](https://github.com/CorporateGuuu/mdts-whatsapp-bot) | Compact Python messaging integration reference | Public supporting source; no current service availability claim |
 
 Private sources require access before an interviewer can inspect them. Public prototypes and tested private drafts have different readiness levels; each repository's documentation should be read with that distinction.
+
+## Contribution evidence
+
+- [GitHub achievements](https://github.com/CorporateGuuu?tab=achievements) — native awards displayed by GitHub.
+- [Contribution and achievement roadmap](GITHUB-ACHIEVEMENTS.md) — reported eligibility, verified public-repository activity and meaningful next steps; not a claim of awards already earned.
+- [![DevOps Platform Lab CI](https://github.com/CorporateGuuu/devops-platform-lab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/CorporateGuuu/devops-platform-lab/actions/workflows/ci.yml)
 
 ## Technical discussions
 
